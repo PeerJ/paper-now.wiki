@@ -1,0 +1,3 @@
+References can be in any format, as long as they have a clear title, author list, publication date and -- most importantly -- a link to the cited item (this link allows the items in the reference list to be matched with the inline citations, so the metadata can be displayed in a popup).
+
+[Katrin Leinweber](https://github.com/katrinleinweber/) created a [CSL style](https://raw.githubusercontent.com/katrinleinweber/Zotero-styles/master/paper-now.csl) for use when exporting from Zotero, Mendeley etc.
