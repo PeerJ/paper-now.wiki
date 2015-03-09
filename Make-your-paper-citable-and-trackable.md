@@ -1,5 +1,7 @@
 This is a proposed method for using [Zenodo](http://zenodo.org/) to archive each release of a paper, then using the registered DOI to track mentions of the paper. However, it's making use of a process designed for archiving code repositories, so may need some alteration before it's completely appropriate for this purpose.
 
+## Instructions
+
 1. When your paper is ready, follow [GitHub's "Making Your Code Citable" instructions](https://guides.github.com/activities/citable-code/) to archive your repository in Zenodo and generate a DOI.
 1. Change the import type to "Journal Article", select the [Creative Commons Attribution (CC-BY) licence](https://creativecommons.org/licenses/by/4.0/) - or a similar licence - and edit the list of authors to only include the real contributors to your paper. ![Metadata options in Zenodo](https://gist.githubusercontent.com/hubgit/d67787134af2cd46198c/raw/f73c0dca982840a0cb7461c55ad7a1335453086c/zenodo-screenshot.png)
 1. Add the github.io URL of your paper to the "Related identifiers" section in Zenodo, so that mentions of this URL are (potentially) included in the metrics: ![Zenodo related identifiers](https://gist.githubusercontent.com/hubgit/d67787134af2cd46198c/raw/235ef3b908548e5b3611475be2b95d6c0297be9c/related-identifiers.png)
