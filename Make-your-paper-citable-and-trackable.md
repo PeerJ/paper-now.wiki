@@ -7,5 +7,5 @@
 ## Problems
 
 * There may turn out to be a better way of doing this, allowing authors to deposit only the paper + data rather than the whole repository.
-* The DOI resolves to the Zenodo repository, so links to the GitHub-hosted version of the paper might not be counted as part of the metrics.
+* The DOI resolves to the Zenodo repository, so links to the GitHub-hosted version of the paper might not be counted as part of the metrics. Will setting a related identifier help? ![Setting a related identifier in Zenodo](https://gist.githubusercontent.com/hubgit/d67787134af2cd46198c/raw/5020f22e601ecdce52d2e218692c8efe70064662/related-identifiers.png)
 
