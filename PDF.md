@@ -11,3 +11,8 @@ prince --javascript https://peerj.github.io/paper-now/ paper-now.pdf
 See [Prince's documentation](http://www.princexml.com/doc/command-line/) for more command-line options.
 
 Note that the print stylesheet is a work-in-progress, and Prince is currently not compatible with MathJax.
+
+## Related links
+
+* [PubCSS](https://github.com/thomaspark/pubcss)
+* [Printing a book with CSS](http://alistapart.com/article/boom)
