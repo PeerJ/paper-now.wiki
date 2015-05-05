@@ -9,4 +9,4 @@
 
 ## Related Links
 
-* [[Standalone Articles|Standalone-Articles]]
+* [[Other examples of standalone articles|Standalone-Articles]]
